@@ -7,7 +7,7 @@ tags:
     - app
 ---
 
-Using Trovu on your smartphone just got easier. With the new PWA, you can access a full-screen Trovu experience, including its suggestions, directly from your phone's home screen with just a tap.
+Using Trovu on your smartphone just got easier. With the PWA, you can access Trovu, including its suggestions, directly from your phone's home screen with just a tap.
 
 To install the app, [see the docs](https://trovu.net/docs/users/integration/#pwa-progressive-web-app).
 

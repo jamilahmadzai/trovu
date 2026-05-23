@@ -183,13 +183,14 @@ How to use:
 
 On many operating systems, you can also install a [Progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) of Trovu.
 
+On Android, Trovu opens from the home-screen icon in the browser display mode. This keeps shortcut targets in the normal browser context, so Android can route them to the default browser or a matching app such as YouTube or Google Maps instead of keeping them inside a standalone Trovu window.
+
 1. Open [trovu.net](https://trovu.net/) in the browser.
 1. Open the browser menu.
-1. Tap on _Install app_.
-1. In the dialog, tap on _Install_.
-1. In the next dialog, tap on _Add to homescreen_.
+1. Tap on _Install app_ or _Add to Home screen_.
+1. Confirm the dialog shown by your browser.
 1. Go to your home screen.
-1. You will find a new icon _Trovu_. Tap on it. The Trovu PWA will open.
+1. You will find a new icon _Trovu_. Tap on it. Trovu will open.
 1. To change the language or country, tap on the language/country in the upper right corner. By tapping on _Advanced_, you can also [set your GitHub account](advanced.md).
 
-Now, you will find the Trovu icon on your phone home screen. Tap on it to open the Trovu PWA.
+Now, you will find the Trovu icon on your phone home screen. Tap on it to open Trovu.

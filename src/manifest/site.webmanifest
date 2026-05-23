@@ -41,7 +41,7 @@
     ],
     "background_color": "#ffffff",
     "start_url": "/index.html",
-    "display": "standalone",
+    "display": "browser",
     "theme_color": "#343a40",
     "dir": "auto",
     "lang": "en",
